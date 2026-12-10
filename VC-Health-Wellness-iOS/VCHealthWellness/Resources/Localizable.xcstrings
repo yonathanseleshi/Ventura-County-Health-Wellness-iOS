@@ -1,0 +1,26 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "app.displayName": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ventura County Health & Wellness"
+          }
+        }
+      }
+    },
+    "prototype.banner.label": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demonstration Environment — Synthetic Data (Simulated Date: July 15, 2027)"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
